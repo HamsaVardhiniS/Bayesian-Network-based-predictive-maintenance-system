@@ -110,11 +110,4 @@ Failure Risk Prediction
 - Extend the framework to FD004.
 - Validate model robustness under multiple operating conditions and multiple fault modes.
 
-### Enhancements
-- Dynamic Bayesian Networks (DBN)
-- Real-time health monitoring
-- Online inference and prediction
-- Deep Learning–Bayesian hybrid models
-- Explainable AI for maintenance recommendations
-
 ---
