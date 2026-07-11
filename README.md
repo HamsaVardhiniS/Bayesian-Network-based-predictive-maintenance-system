@@ -4,7 +4,7 @@
 
 This project presents an interpretable predictive maintenance framework for aircraft turbofan engines using the NASA C-MAPSS dataset. The approach combines signal processing, dimensionality reduction, Hidden Markov Models (HMM), and Bayesian Networks to assess engine health and estimate failure risk.
 
-The current implementation focuses on the **FD002** subset, which contains multiple operating conditions and realistic degradation trajectories.
+The framework has been successfully implemented and evaluated on **FD001** and **FD002** subsets of the C-MAPSS dataset, covering both single and multiple operating condition scenarios.
 
 ---
 
@@ -24,7 +24,17 @@ The objective of this project is to:
 
 ## Dataset
 
-**Dataset:** NASA C-MAPSS FD002
+**Dataset:** NASA C-MAPSS
+
+### FD001
+- Single operating condition
+- Single fault mode
+- Run-to-failure engine trajectories
+
+### FD002
+- Multiple operating conditions
+- Single fault mode
+- More complex degradation behavior
 
 **Features:**
 - Engine ID
@@ -32,42 +42,37 @@ The objective of this project is to:
 - 3 Operational Settings
 - 21 Sensor Measurements
 
-**Characteristics:**
-- Multiple operating conditions
-- Multiple fault modes
-- Run-to-failure engine trajectories
-
 ---
 
 ## Workflow
 
 ```text
-FD002 Dataset
-      ↓
+NASA C-MAPSS Dataset
+         ↓
 RUL Generation
-      ↓
+         ↓
 EDA
-      ↓
+         ↓
 Operating Condition Analysis
-      ↓
+         ↓
 Condition-wise Normalization
-      ↓
+         ↓
 Sensor Selection
-      ↓
+         ↓
 Feature Engineering
-      ↓
+         ↓
 Feature Standardization
-      ↓
+         ↓
 PCA
-      ↓
+         ↓
 Health Score Generation
-      ↓
+         ↓
 Hidden Markov Model
-      ↓
+         ↓
 Health State Identification
-      ↓
+         ↓
 Bayesian Network
-      ↓
+         ↓
 Failure Risk Prediction
 ```
 
@@ -104,12 +109,5 @@ Failure Risk Prediction
 ### FD004
 - Extend the framework to FD004.
 - Validate model robustness under multiple operating conditions and multiple fault modes.
-
-### Enhancements
-- Dynamic Bayesian Networks (DBN)
-- Real-time health monitoring
-- Online inference and prediction
-- Deep Learning–Bayesian hybrid models
-- Explainable AI for maintenance recommendations
 
 ---
